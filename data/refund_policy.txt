@@ -1,0 +1,37 @@
+ECOMMERCE REFUND POLICY
+=======================
+
+1. ELIGIBILITY WINDOW
+   - Refund requests must be made within 30 days of purchase date.
+   - Requests after 30 days are automatically denied.
+
+2. PRODUCT CATEGORIES
+   - Electronics: Eligible for refund ONLY if unopened and in original packaging.
+   - Clothing & Apparel: Eligible for refund if unworn and tags intact.
+   - Books & Media: Non-refundable once delivered.
+   - Furniture: Eligible for refund within 7 days only.
+   - Grocery & Food: Non-refundable.
+   - General Products: Eligible for refund within 30 days.
+
+3. DAMAGE & DEFECTS
+   - Items damaged during delivery: Full refund eligible, must be reported within 48 hours of delivery.
+   - Manufacturing defects: Full refund eligible within 30 days.
+   - Customer-caused damage: Not eligible for refund.
+
+4. ORDER STATUS
+   - Orders with status "delivered": Eligible for refund per above rules.
+   - Orders with status "processing" or "shipped": Can be cancelled for full refund.
+   - Orders with status "cancelled": Already refunded, no further action needed.
+
+5. SALE ITEMS
+   - Items purchased during a sale or with a discount code of more than 20% are non-refundable.
+
+6. REFUND AMOUNTS
+   - Full refund: Original purchase amount returned.
+   - Partial refund: 50% of purchase amount (for borderline cases at agent discretion).
+   - No refund: Request denied.
+
+7. SPECIAL CASES
+   - If customer has more than 3 refund requests in the past 6 months: Flag for manual review.
+   - VIP customers (order amount > 50000): Always escalate to human agent.
+   - Duplicate refund requests for same order: Automatically denied.
